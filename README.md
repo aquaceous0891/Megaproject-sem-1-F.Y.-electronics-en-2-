@@ -15,8 +15,8 @@ Our project is Automatic Floor Cleaning Robot. It is used to clean surface.
 - [Diya report](diya%20report%20%281%29.pdf)
 
 ## Photo
-![Automatic floor cleaner (side)](automatic.jpeg)
-![Automatic floor cleaner (front)](automatic2.jpeg)
+![Automatic floor cleaner (side)](automatic.jpg)
+![Automatic floor cleaner (front)](automatic2.jpg)
 ![Diya](diya.jpeg)
 
 ## Video

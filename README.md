@@ -20,5 +20,5 @@ Our project is Automatic Floor Cleaning Robot. It is used to clean surface.
 ![Diya](diya.jpeg)
 
 ## Video
-[Automatic floor cleaner demo (mobility)] <https://drive.google.com/file/d/1m7aKpcxy-1SFsWDalcnM0UKbrMKXzwXg/view?usp=sharing>
-[Automatic floor cleaner demo (vacuum)] <https://drive.google.com/file/d/12zLJ2vTuR0gJZ3Z5oTFxWpK8ZpZ-rAFX/view?usp=sharing>
+- [Automatic floor cleaner demo (mobility)] <https://drive.google.com/file/d/1m7aKpcxy-1SFsWDalcnM0UKbrMKXzwXg/view?usp=sharing>
+- [Automatic floor cleaner demo (vacuum)] <https://drive.google.com/file/d/12zLJ2vTuR0gJZ3Z5oTFxWpK8ZpZ-rAFX/view?usp=sharing>
